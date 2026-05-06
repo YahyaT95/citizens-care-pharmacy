@@ -4,11 +4,15 @@ import HoursCard from "@/components/sections/HoursCard";
 import StaffPreview from "@/components/sections/StaffPreview";
 import FaqSection from "@/components/sections/FaqSection";
 import CommunityBanner from "@/components/sections/CommunityBanner";
+import ComingSoonBanner from "@/components/layout/ComingSoonBanner";
 
 export default function HomePage() {
   return (
     <>
-      <Hero />
+      <div className="relative">
+        <Hero />
+        <ComingSoonBanner />
+      </div>
       <ServicesGrid />
       <StaffPreview />
       <CommunityBanner />

@@ -104,4 +104,5 @@ export interface BusinessConfig {
   readonly seo: SeoConfig;
   readonly patientPortalUrl?: string;
   readonly social?: SocialLinks;
+  readonly comingSoon?: boolean;
 }

@@ -9,7 +9,8 @@ const config: BusinessConfig = {
     "Citizens Care Pharmacy has served the Westland community with personalized pharmaceutical care. " +
     "We take the time to know our patients by name, answer your questions, and make sure every prescription is right. " +
     "Come in and experience the difference a neighborhood pharmacy makes.",
-  established: 2025, // TODO: confirm founding year
+  established: 2025,
+  comingSoon: true, // Set to false when the pharmacy opens
 
   contact: {
     phone: "(734) 710-3003", // TODO: real phone number

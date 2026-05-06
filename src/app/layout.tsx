@@ -62,6 +62,9 @@ export const metadata: Metadata = {
     description: seo.metaDescription,
     images: [`${SITE_URL}/logo.svg`],
   },
+  verification: {
+    google: "bhLtYXXXWB39LoyxVwPPIxmV2uI5fXE0s5YpoIg6OZU",
+  },
   robots: {
     index: true,
     follow: true,
