@@ -4,8 +4,9 @@ import { siteConfig } from "@/lib/config-loader";
 import LocationMap from "@/components/sections/LocationMap";
 
 export const metadata: Metadata = {
-  title: `About | ${siteConfig.businessName}`,
-  description: siteConfig.aboutText.slice(0, 160),
+  title: `About Us | Neighborhood Pharmacy in Westland, MI`,
+  description: `Citizens Care Pharmacy has served Westland, MI since 2010. Personalized pharmaceutical care at 32888 Warren Rd — we know our patients by name.`,
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {

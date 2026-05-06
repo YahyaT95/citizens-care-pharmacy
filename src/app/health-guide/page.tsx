@@ -7,9 +7,9 @@ import {
 } from "../../../business/health-guide";
 
 export const metadata: Metadata = {
-  title: `Health Guide | ${siteConfig.businessName}`,
-  description:
-    "Browse common health conditions, symptoms, OTC recommendations, and when to see a doctor — from the pharmacists at Citizens Care Pharmacy.",
+  title: `OTC Health Guide | Citizens Care Pharmacy Westland MI`,
+  description: `Browse 25+ common health conditions, symptoms, over-the-counter product recommendations, and when to see a doctor — from the pharmacists at Citizens Care Pharmacy in Westland, MI.`,
+  alternates: { canonical: "/health-guide" },
 };
 
 export default function HealthGuidePage() {

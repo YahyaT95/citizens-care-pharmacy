@@ -29,7 +29,11 @@ export default function Hero() {
             <div className="flex flex-wrap justify-center lg:justify-start gap-3 mb-4">
               <a
                 href={`tel:${contact.phone.replace(/\D/g, "")}`}
-                className="inline-flex items-center gap-2 bg-[var(--brand-primary)] text-white font-semibold px-6 py-3 rounded-lg hover:opacity-90 transition-opacity"
+                className="inline-flex items-center gap-2 font-semibold px-6 py-3 rounded-lg text-white hover:scale-[1.035] hover:shadow-[0_6px_22px_rgba(200,150,12,0.45)] transition-all duration-200"
+                style={{
+                  background: "linear-gradient(135deg, #255418 0%, #C8960C 100%)",
+                  animation: "btn-bounce-in 0.75s cubic-bezier(0.34,1.56,0.64,1) both",
+                }}
                 aria-label={`Call us at ${contact.phone}`}
               >
                 <PhoneIcon />
@@ -68,7 +72,11 @@ export default function Hero() {
                 href={contact.address.googleMapsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 border-2 border-gray-200 text-gray-700 font-medium px-5 py-2.5 rounded-lg hover:border-[var(--brand-primary)] hover:text-[var(--brand-primary)] transition-colors"
+                className="inline-flex items-center gap-2 font-medium px-5 py-2.5 rounded-lg text-white hover:scale-[1.035] hover:shadow-[0_6px_22px_rgba(200,150,12,0.45)] transition-all duration-200"
+                style={{
+                  background: "linear-gradient(135deg, #255418 0%, #C8960C 100%)",
+                  animation: "btn-bounce-in 0.75s cubic-bezier(0.34,1.56,0.64,1) 130ms both",
+                }}
               >
                 <MapPinIcon />
                 Get Directions

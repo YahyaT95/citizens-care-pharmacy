@@ -4,35 +4,35 @@ import type { BusinessConfig } from "@/domain/types";
 // Fill in real values before going live. Placeholder values are marked with TODO.
 const config: BusinessConfig = {
   businessName: "Citizens Care Pharmacy",
-  tagline: "Your neighborhood pharmacy in Westland, MI — personal care, every time.",
+  tagline: "Find what you need, call ahead to save time, or visit us for personalized care. We make your pharmacy experience seamless — from health guidance to prescription delivery.",
   aboutText:
     "Citizens Care Pharmacy has served the Westland community with personalized pharmaceutical care. " +
     "We take the time to know our patients by name, answer your questions, and make sure every prescription is right. " +
     "Come in and experience the difference a neighborhood pharmacy makes.",
-  established: 2010, // TODO: confirm founding year
+  established: 2025, // TODO: confirm founding year
 
   contact: {
-    phone: "(734) 000-0000", // TODO: real phone number
-    fax: "(734) 000-0001",   // TODO: real fax number or remove
-    email: "info@citizenscarepharmacy.com", // TODO: real email or remove
+    phone: "(734) 710-3003", // TODO: real phone number
+    fax: "(734) 710-3004",   // TODO: real fax number or remove
+    email: "citizenscarepharmacy@gmail.com", // TODO: real email or remove
     address: {
       street: "32888 Warren Rd",
       city: "Westland",
       state: "MI",
       zip: "48185",
-      googleMapsUrl: "https://maps.google.com/?q=32888+Warren+Rd+Westland+MI+48185",
-      googleMapsEmbedSrc: "", // TODO: add Google Maps Embed API embed URL
+      googleMapsUrl: "https://maps.app.goo.gl/BKELTo6eqgQGnHZ9A",
+      googleMapsEmbedSrc: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3191.0347645255697!2d-83.36704652379623!3d42.34006803636427!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x883b4dce9ca7760d%3A0xf0d572678629cdaa!2sCitizens%20Care%20Pharmacy!5e1!3m2!1sen!2sus!4v1778035444405!5m2!1sen!2sus",
     },
   },
 
   hours: {
     regular: {
-      monday:    { open: "09:00", close: "19:00" },
-      tuesday:   { open: "09:00", close: "19:00" },
-      wednesday: { open: "09:00", close: "19:00" },
-      thursday:  { open: "09:00", close: "19:00" },
-      friday:    { open: "09:00", close: "19:00" },
-      saturday:  { open: "10:00", close: "16:00" },
+      monday:    { open: "09:30", close: "18:00" },
+      tuesday:   { open: "09:30", close: "18:00" },
+      wednesday: { open: "09:30", close: "18:00" },
+      thursday:  { open: "09:30", close: "18:00" },
+      friday:    { open: "09:30", close: "18:00" },
+      saturday:  { open: "10:00", close: "14:00" },
       sunday:    "closed",
     },
     holidayNote: "Hours may vary on holidays. Call ahead to confirm.",
@@ -54,7 +54,7 @@ const config: BusinessConfig = {
       name: "Prescription Refills",
       category: "prescription",
       description:
-        "Refill your prescriptions quickly through our Patient Portal, by phone, or in person.",
+        "Refill your prescriptions quickly by phone, or in person.",
       requiresPrescription: true,
       callToSchedule: false,
       highlightOnHome: true,

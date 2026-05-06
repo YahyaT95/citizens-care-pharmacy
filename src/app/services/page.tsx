@@ -3,8 +3,9 @@ import { siteConfig } from "@/lib/config-loader";
 import { groupByCategory, CATEGORY_LABELS } from "@/domain/services";
 
 export const metadata: Metadata = {
-  title: `Services | ${siteConfig.businessName}`,
-  description: `Full service catalogue for ${siteConfig.businessName} in ${siteConfig.contact.address.city}, ${siteConfig.contact.address.state}.`,
+  title: `Pharmacy Services in Westland, MI`,
+  description: `Prescription filling, immunizations, compounding, medication delivery, and free pharmacist consultations at Citizens Care Pharmacy — 32888 Warren Rd, Westland, MI. Call (734) 710-3003.`,
+  alternates: { canonical: "/services" },
 };
 
 export default function ServicesPage() {

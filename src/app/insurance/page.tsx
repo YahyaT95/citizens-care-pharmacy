@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { siteConfig } from "@/lib/config-loader";
 
 export const metadata: Metadata = {
-  title: `Insurance Plans | ${siteConfig.businessName}`,
-  description:
-    `${siteConfig.businessName} accepts Medicare, Medicaid, Blue Cross, United Healthcare, and many more insurance plans. See the full list.`,
+  title: `Accepted Insurance Plans | Citizens Care Pharmacy Westland MI`,
+  description: `Citizens Care Pharmacy in Westland, MI accepts Medicare, Medicaid, Blue Cross Blue Shield, United Healthcare, Aetna, Cigna, and 50+ more insurance plans.`,
+  alternates: { canonical: "/insurance" },
 };
 
 export default function InsurancePage() {

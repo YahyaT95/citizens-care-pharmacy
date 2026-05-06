@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { siteConfig } from "@/lib/config-loader";
 
 export const metadata: Metadata = {
-  title: `Our Team | ${siteConfig.businessName}`,
-  description:
-    `Meet the dedicated pharmacists and staff at ${siteConfig.businessName} in ${siteConfig.contact.address.city}, ${siteConfig.contact.address.state}.`,
+  title: `Our Pharmacists & Staff | Citizens Care Pharmacy Westland MI`,
+  description: `Meet Dr. Nada Joudi and the Citizens Care Pharmacy team in Westland, MI. Licensed pharmacists offering personalized care and free consultations.`,
+  alternates: { canonical: "/staff" },
 };
 
 export default function StaffPage() {

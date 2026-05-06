@@ -3,9 +3,9 @@ import Link from "next/link";
 import { siteConfig } from "@/lib/config-loader";
 
 export const metadata: Metadata = {
-  title: `Direct Home Care | ${siteConfig.businessName}`,
-  description:
-    `Citizens Care Pharmacy delivers prescriptions to your door in Westland, MI. Visit once to enroll, then enjoy hassle-free home delivery.`,
+  title: `Prescription Delivery in Westland, MI | Direct Home Care`,
+  description: `Citizens Care Pharmacy delivers prescriptions to your door in Westland, Garden City, Livonia, Canton, and nearby Michigan cities. Visit once to enroll — free delivery for eligible patients.`,
+  alternates: { canonical: "/direct-home-care" },
 };
 
 const STEPS = [

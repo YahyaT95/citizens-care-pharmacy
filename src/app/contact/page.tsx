@@ -2,15 +2,15 @@ import type { Metadata } from "next";
 import { siteConfig } from "@/lib/config-loader";
 import HoursCard from "@/components/sections/HoursCard";
 import LocationMap from "@/components/sections/LocationMap";
-import ContactForm from "@/components/forms/ContactForm";
 
 export const metadata: Metadata = {
-  title: `Contact | ${siteConfig.businessName}`,
-  description: `Contact ${siteConfig.businessName} in ${siteConfig.contact.address.city}, ${siteConfig.contact.address.state}. Call ${siteConfig.contact.phone} or send us a message.`,
+  title: `Contact | Pharmacy in Westland, MI — (734) 710-3003`,
+  description: `Call Citizens Care Pharmacy at (734) 710-3003 or visit us at 32888 Warren Rd, Westland, MI 48185. Open Mon–Fri 9:30 AM–6 PM, Sat 10 AM–2 PM.`,
+  alternates: { canonical: "/contact" },
 };
 
 export default function ContactPage() {
-  const { patientPortalUrl, contact, businessName } = siteConfig;
+  const { patientPortalUrl, contact } = siteConfig;
 
   return (
     <>
@@ -19,7 +19,7 @@ export default function ContactPage() {
         <div className="max-w-4xl mx-auto">
           <h1 className="text-4xl font-bold mb-3">Contact Us</h1>
           <p className="text-white/80 text-lg">
-            We'd love to hear from you. Call us, stop by, or send a message below.
+            Call us, stop by, or get directions — we're here to help.
           </p>
         </div>
       </section>
@@ -60,20 +60,6 @@ export default function ContactPage() {
       {/* Location + hours */}
       <LocationMap />
       <HoursCard />
-
-      {/* General contact form */}
-      <section className="py-16 px-4 bg-gray-50">
-        <div className="max-w-xl mx-auto">
-          <h2 className="text-2xl font-bold text-gray-900 mb-2">
-            Send Us a Message
-          </h2>
-          <p className="text-gray-500 text-sm mb-8">
-            For general inquiries about {businessName}. For prescription matters,
-            please use the Patient Portal or call us.
-          </p>
-          <ContactForm />
-        </div>
-      </section>
     </>
   );
 }
