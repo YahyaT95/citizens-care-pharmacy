@@ -120,10 +120,10 @@ const config: BusinessConfig = {
       bio: "Dr. Joudi brings over 15 years of pharmaceutical expertise to Citizens Care Pharmacy. She is passionate about patient education and takes the time to ensure every patient fully understands their medications and treatment plans.",
     },
     {
-      id: "ahmed-darwich",
-      name: "Ahmed Darwich",
-      role: "Pharmacy Technician",
-      bio: "Ahmed is a certified pharmacy technician with a keen eye for detail and a commitment to accuracy. He works diligently to ensure prescriptions are filled correctly and efficiently.",
+      id: "alex-darwich",
+      name: "Alex Darwich",
+      role: "Driver",
+      bio: "Alex is a dependable pharmacy driver who makes sure prescriptions are delivered safely, accurately, and on time. He treats every delivery with care and works hard to provide a reliable service for our patients.",
     },
     {
       id: "sara",
