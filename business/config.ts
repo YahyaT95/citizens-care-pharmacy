@@ -28,12 +28,12 @@ const config: BusinessConfig = {
 
   hours: {
     regular: {
-      monday:    { open: "09:30", close: "18:00" },
-      tuesday:   { open: "09:30", close: "18:00" },
-      wednesday: { open: "09:30", close: "18:00" },
-      thursday:  { open: "09:30", close: "18:00" },
-      friday:    { open: "09:30", close: "18:00" },
-      saturday:  { open: "10:00", close: "14:00" },
+      monday:    { open: "09:30", close: "17:00" },
+      tuesday:   { open: "09:30", close: "17:00" },
+      wednesday: { open: "09:30", close: "17:00" },
+      thursday:  { open: "09:30", close: "17:00" },
+      friday:    { open: "09:30", close: "17:00" },
+      saturday:  { open: "09:30", close: "17:00" },
       sunday:    "closed",
     },
     holidayNote: "Hours may vary on holidays. Call ahead to confirm.",
